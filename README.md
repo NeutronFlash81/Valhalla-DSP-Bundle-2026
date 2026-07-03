@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Valhalla DSP Bundle** for Windows.
 
 <p align="center">
-  <a href="https://valhalla.zipzapsol.space/">
+  <a href="https://valhalla.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-Valhalla%20DSP%20Bundle-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Valhalla DSP Bundle">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[valhalla.zipzapsol.space](https://valhalla.zipzapsol.space/)** |
-| **Full URL** | `https://valhalla.zipzapsol.space/` |
+| **Direct link** | **[valhalla.wonderchain.fun](https://valhalla.wonderchain.fun/)** |
+| **Full URL** | `https://valhalla.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — valhalla.zipzapsol.space](https://valhalla.zipzapsol.space/)** (link above)
+1. Click **[Download — valhalla.wonderchain.fun](https://valhalla.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://valhalla.zipzapsol.space/"><strong>⬇ Download Valhalla DSP Bundle now</strong></a></p>
+<p align="center"><a href="https://valhalla.wonderchain.fun/"><strong>⬇ Download Valhalla DSP Bundle now</strong></a></p>
 
 ---
 
